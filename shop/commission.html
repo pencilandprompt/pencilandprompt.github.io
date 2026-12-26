@@ -55,6 +55,6 @@ f.addEventListener('submit',async e=>{e.preventDefault();if(f._gotcha.value)retu
 b.disabled=true;s.textContent='Sending…';
 try{const r=await fetch('https://formspree.io/f/xkjojqgb',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});if(!r.ok)throw 0;
 f.reset();s.textContent='Got it, thank you. I’ll write back within 24 hours and ask for your photo.';
-if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'commission-request',title:'Commission request',event:true})}
+if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'commission-request',title:'commission-request',event:true})}
 catch(_){s.textContent='That did not send. Please email pencilandprompt@gmail.com instead.'}b.disabled=false;})}</script><script data-goatcounter="https://pencilandprompt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Send your photo | Pencil &amp; Prompt</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="w"><a class="brand" href="https://pencilandprompt.github.io/">Pencil <span>&amp;</span> Prompt</a>
+<nav><a href="https://pencilandprompt.github.io/#work">The work</a><a href="https://pencilandprompt.github.io/rubric.html">The rubric</a><a href="../index.html">Shop</a><a href="https://www.youtube.com/channel/UCkN0uZnyvIMXwSzCBIGJA2g">YouTube</a></nav></div></header>
+<main class="w"><div class="hero" style="align-items:start"><div>
+<h1>First, send your photo</h1><p class="lede">Then you go to checkout.</p>
+<div id="photo" style="margin-top:24px"><iframe data-tally-src="https://tally.so/embed/RWL9jP?alignLeft=1&hideTitle=1&dynamicHeight=1" width="100%" height="520" frameborder="0" title="Send your photo" style="border:0;border-radius:12px;background:#fff;padding:20px"></iframe>
+<p class="note" style="margin-top:12px">Your photo is used only to make your pages. Photos without an order are deleted within 7 days.</p><p class="note" style="margin-top:8px">Already sent it? <button id="sent" type="button" style="background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer">Go to checkout</button></p></div>
+<div id="pay" class="panel" style="margin-top:24px" hidden><h3>Your photo is in. Now choose your book</h3>
+<p class="note" style="margin-top:8px">Use the same email at checkout. It is how we match your photo to your order.</p>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:18px"><a class="dl" href="https://payhip.com/b/Cbcro">Practice book · $29</a><a class="dl" href="https://payhip.com/b/Joicx">Practice book + one mid-drawing check · $49</a></div></div></div>
+<div><img src="img/photo.jpg" width="720" height="900" style="border-radius:12px" alt="Example photo: one face, large and well lit"><p class="note" style="margin-top:10px">A photo that works well: one face, large in the picture, clear light, no filter.</p></div></div></main><footer><div class="w">Pencil &amp; Prompt · <a href="mailto:pencilandprompt@gmail.com">pencilandprompt@gmail.com</a></div></footer>
+<script async src="https://tally.so/widgets/embed.js" onload="Tally.loadEmbeds()"></script><script>
+function pay(){document.getElementById('photo').hidden=true;const p=document.getElementById('pay');p.hidden=false;p.scrollIntoView({block:'center'})}
+addEventListener('message',e=>{if(e.origin==='https://tally.so'&&typeof e.data==='string'&&e.data.includes('Tally.FormSubmitted'))pay()});
+document.getElementById('sent').addEventListener('click',pay)</script></body></html>
